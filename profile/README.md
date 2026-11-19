@@ -1,6 +1,6 @@
 ***Stay tuned for more info on the echoes task management workflow & templates***
 
-# *echoes* GitHub Guidelines & Templates
+# *echoes* GitHub Procedures and HowTos
 The public `.github` repo contains the common GitHub templates & workflows for all echoes projects.
 - [All Hands Guide](allHandsGuide.md)
 - [Playtest Guidelines](playtestGuidelines.md)
