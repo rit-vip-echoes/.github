@@ -14,6 +14,7 @@ The public `.github` repo contains the common GitHub templates & workflows for a
    - [Music Composition](musicComposition.md)
    - [Art and Asset Software](artAndAssetSoftwares.md)
 - [Technical Requirements & Building to WebGL](webGLBuild.md)
+- [Unity Profiler Guide](unityProfilerGuide.md)
 - [Development Operations](devOps.md)
 - [Version Control](versionControl.md)
   - [Branching](branches.md) 
