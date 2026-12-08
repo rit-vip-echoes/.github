@@ -61,6 +61,24 @@ Each profiler module has a key for what each color means, refer to that,
 the graphs typically have a key, and hovering over it could show you the amount that
 each item takes up on the frame you are hovering.
 
+for example, we can see here in this image below that the physics is taking up a large part of the frametime.
+in this case, I had 400 nav agents without collision in the scene, and then added rigidbodies to all of them
+
+one of the very common ways that we incur performance costs is from these abstractions, such as rigidbodies,
+which obscures the fact that they are doing a lot of computation to function. the profiler can help you
+recognize these hidden costs and address them as appropriate.
+
+*tip: you can disable the "clear on play" setting for the profiler data to carry over between plays
+this can be a quick and dirty way to get a side-by-side comparison.*
+
+<img width="618" height="243" alt="rigidbodies_case_study" src="https://github.com/user-attachments/assets/49d01309-38f5-4b30-b95c-894a7377c3b6" />
+
+Once you set your cursor to a certain frame you can also use the heiarchy view in the section below to
+display thing in order of the most time spent on this frame, which could show you what to prioritize
+if the basic graph is not detailed enough.
+
+<img width="600" height="258" alt="profiler_hiearchy" src="https://github.com/user-attachments/assets/7e4c36d8-c528-43b0-be56-01d8a7c55f0e" />
+
 ## NOTE:
 
 However, the unity profiler is only a *single* tool in your toolkit, since this echoes
