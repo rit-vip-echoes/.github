@@ -65,7 +65,7 @@ for example, we can see here in this image below that the physics is taking up a
 in this case, I had 400 nav agents without collision in the scene, and then added rigidbodies to all of them
 
 one of the very common ways that we incur performance costs is from these abstractions, such as rigidbodies,
-which obscures the fact that they are doing a lot of computation to function. the profiler can help you
+which obscures the fact that they are doing a lot of computation to perform their intended function. the profiler can help you
 recognize these hidden costs and address them as appropriate.
 
 *tip: you can disable the "clear on play" setting for the profiler data to carry over between plays
