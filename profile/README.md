@@ -8,7 +8,7 @@ Current *echoes* team members can and should use the [*Production task board*](h
 - [Playtest Guidelines](playtestGuidelines.md)
 - [Team Management](teamMgmt.md) - See the [Miro production workflow](https://miro.com/app/board/uXjVE_Rr0u4=/?share_link_id=500078833295) for an overview of how task management is leveraged.
   - [Sprint Management](sprintMgmt.md)
-  - [Task Management Pt.1](taskMgmt.md)
+  - [Task Management](taskMgmt.md)
 - [Naming Conventions, Coding Standards and Unity Standards](namingConventionsAndCodeStandards.md)
 - [Art and Aesthetics Standards](assetStandards.md)
    - [Audio Pipeline Guide](audioPipelineGuide.md)
