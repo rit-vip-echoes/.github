@@ -4,7 +4,6 @@ The public `.github` repo contains the common GitHub templates & workflows for a
 Current *echoes* team members can and should use the [*Production task board*](https://github.com/orgs/rit-vip-echoes/projects/13) for cross-team tasks and to make production process improvement suggestions.
 
 ## Procedures and HowTos
-- [All Hands Guide](allHandsGuide.md)
 - [Playtest Guidelines](playtestGuidelines.md)
 - [Team Management](teamMgmt.md) - See the [Miro production workflow](https://miro.com/app/board/uXjVE_Rr0u4=/?share_link_id=500078833295) for an overview of how task management is leveraged.
   - [Sprint Management](sprintMgmt.md)
