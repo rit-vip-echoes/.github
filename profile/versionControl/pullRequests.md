@@ -13,8 +13,6 @@ Make a pull request when you’ve finished a feature to the point that it’s re
 8. Request a review from the team lead and up to one other member.
    
 10. Update the task board. Move the relevant tasks/issues to `under review` or similar column in the project board.
-   
-   
 
 ## Approval
 - Approval standards should be set by each team, its reccomended that the lead and one other team member approve the pull request.

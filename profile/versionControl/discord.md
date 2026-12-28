@@ -1,5 +1,4 @@
-# DevOps
-## GitHub Discord Integration
+# GitHub Discord Integration
 
 [Discord WebHook Tutorial](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
